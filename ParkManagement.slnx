@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ParkMagementApplication/ParkMagement.Application.csproj" />
+  <Project Path="ParkManagementApi/ParkManagement.Api.csproj" />
+  <Project Path="ParkManagementDomain/ParkManagement.Domain.csproj" />
+  <Project Path="ParkManagementInfrastructure/ParkManagement.Infrastructure.csproj" />
+  <Project Path="ParkManagementTest/ParkManagement.Test.csproj" Id="1826687b-5208-4a10-a00a-6267643f3c18" />
+</Solution>
